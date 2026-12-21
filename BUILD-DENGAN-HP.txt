@@ -1,0 +1,11 @@
+BUILD APK DENGAN HP SAJA (GitHub Actions)
+
+1. Buat repository baru di https://github.com/new dengan nama LogoBitmap dan pilih Public atau Private.
+2. Buka repository > Add file > Upload files.
+3. Upload seluruh ISI folder LogoBitmap (bukan folder luarnya) termasuk folder .github/workflows/build-apk.yml. Jika pemilih file HP tidak menampilkan folder tersembunyi .github, buat file workflow melalui Add file > Create new file dengan nama .github/workflows/build-apk.yml lalu salin isi file tersebut dari paket sumber.
+4. Commit perubahan ke branch main.
+5. Buka tab Actions > Build LogoBitmap APK > Run workflow (jika belum berjalan otomatis).
+6. Tunggu job selesai dengan tanda hijau. Buka hasil run, bagian Artifacts, unduh LogoBitmap-debug-apk.zip.
+7. Ekstrak ZIP hasil unduhan. Instal app-debug.apk di Android. Jika diminta, izinkan instalasi dari sumber tersebut.
+
+Catatan: Build berjalan di server GitHub Actions, bukan di HP. Tidak perlu Android Studio/laptop. APK debug cocok untuk instalasi dan pengujian pribadi.
